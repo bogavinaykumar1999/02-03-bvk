@@ -7,6 +7,7 @@
 ## Breaking Changes
 
 ## Changes since v7.14.2
+- [#3177](https://github.com/oauth2-proxy/oauth2-proxy/pull/3177) feat: add options to automate retries for IdP or CSRF erros (@TimFiernkranz)
 
 # V7.14.2
 
